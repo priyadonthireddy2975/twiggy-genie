@@ -1,0 +1,40 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "description": "AI-powered food ordering platform with secure MCP integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "db:seed": "tsx prisma/seed.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priyadonthireddy2975/twiggy-genie.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/priyadonthireddy2975/twiggy-genie/issues"
+  },
+  "homepage": "https://github.com/priyadonthireddy2975/twiggy-genie#readme",
+  "private": true,
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "prisma": "^7.10.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "effect": "3.22.1",
+    "mysql2": "3.25.0"
+  }
+}
