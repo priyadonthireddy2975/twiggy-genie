@@ -7,7 +7,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "db:seed": "tsx prisma/seed.ts",
     "dev": "tsx watch apps/server/src/server.ts",
-    "test:auth": "tsx --test tests/auth.test.ts"
+    "test:auth": "tsx --test tests/auth.test.ts",
+    "test:mcp": "tsx tests/mcp-smoke.ts",
+    "test:security": "tsx tests/mcp-security.ts"
   },
   "repository": {
     "type": "git",
@@ -23,6 +25,7 @@
   "homepage": "https://github.com/priyadonthireddy2975/twiggy-genie#readme",
   "private": true,
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "bcryptjs": "^3.0.3",

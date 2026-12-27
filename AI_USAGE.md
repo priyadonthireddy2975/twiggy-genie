@@ -110,3 +110,71 @@ execution rather than AI-generated estimates.
 
 This document will be updated throughout the five-day
 development period.
+---
+
+## Day 2 - Commerce API, MCP Server and Security
+
+Date: 27 December 2026
+AI Assistant: ChatGPT
+
+### AI Assistance
+
+ChatGPT provided implementation guidance, code suggestions,
+debugging support, architecture explanations and test design.
+
+### Tasks Completed
+
+- Restaurant search and menu filtering
+- Dietary and allergen guardrails
+- Distance-based ETA calculation
+- Cart management and budget enforcement
+- Secure order confirmation and placement
+- Order tracking and cancellation
+- Automatic order lifecycle simulator
+- Authenticated Streamable HTTP MCP integration
+- Ten typed MCP tools
+- MCP smoke and security testing
+
+### Engineering Decisions
+
+- Shared commerce logic across REST and MCP.
+- Stateless MCP transport.
+- Transactional database modifications.
+- Single-use, expiring confirmation IDs.
+- Cart version validation.
+- Exclusion of untrusted restaurant descriptions.
+- Server-side safety enforcement.
+
+### Debugging
+
+Corrected a restaurant search route integration issue.
+
+Verified that over-budget cart updates are rejected and
+the original cart remains unchanged.
+
+Tested expired confirmations, replay protection,
+cross-user isolation and additional high-value confirmation.
+
+### Actual Verification Results
+
+- TypeScript compilation: Passed
+- npm audit: 0 vulnerabilities
+- Authentication tests: 7/7 passed
+- MCP smoke tests: All passed
+- MCP security tests: 12/12 passed
+- MCP Inspector: 0 errors and 10 schema portability warnings
+
+### Human Involvement
+
+Implemented code locally in VS Code, executed commands,
+tested endpoints, reported errors, verified results
+and maintained project documentation.
+
+All reported results are based on actual local tests.
+No pending agent evaluation or deployment results are claimed.
+
+### Next Phase
+
+Genie AI agent, streaming chat, multi-turn ordering,
+natural-language evaluations and public deployment.
+
